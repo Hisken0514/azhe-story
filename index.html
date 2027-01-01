@@ -3,39 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>阿哲｜筆記本的最後一頁</title>
-<meta name="description" content="陪山貓阿哲從故鄉走到山城，看他記下每個人，最後一頁第一次寫自己。">
-<!-- 製作中，先不讓搜尋引擎收錄。正式公開時刪掉這行。 -->
+<title>阿哲</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4 56 32 32 60 8 32z' fill='%23dca032' stroke='%23000' stroke-width='5'/%3E%3Cpath d='M32 15l4 13 11 4-11 4-4 13-4-13-11-4 11-4z' fill='%23000'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-SxhfkCqZ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BpROKRnH.css">
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/fly-D0AYrZsh.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/fly-DNkjRbI7.css">
 </head>
 <body>
 <div id="scroller" tabindex="-1">
   <main id="track">
     <div id="stage">
+      <canvas id="sky" aria-hidden="true"></canvas>
       <div id="world"></div>
       <div id="ui">
-        <header id="intro"><h1></h1><p id="subtitle"></p><p id="hint"></p></header>
+        <header id="intro"><h1></h1><p id="hint"></p></header>
         <div id="caption" class="paper" aria-live="polite"><p></p></div>
-        <section id="end" class="paper" aria-labelledby="end-title"><h2 id="end-title"></h2><p></p><div class="row"><button type="button" class="tag again"></button><button type="button" class="tag meet"></button></div></section>
+        <button type="button" id="hero"></button>
+        <div id="room"></div>
+        <div id="laptop"><div class="screen"></div></div>
         <nav id="dots"></nav>
         <button type="button" id="next" class="tag"></button>
       </div>
-      <section id="about" role="dialog" aria-modal="true" aria-labelledby="about-title" hidden>
-        <div class="page">
-          <h2 id="about-title" tabindex="-1"></h2><p class="how"></p>
-          <div class="things"></div>
-          <button type="button" class="tag close"></button>
-        </div>
-        <div class="lamp"></div>
-      </section>
+      <dialog id="sheet"><div class="card"><div class="inner"></div><button type="button" class="close tag"></button></div></dialog>
       <div id="turn"><p></p></div>
       <div id="curtain"></div>
     </div>
   </main>
 </div>
-<noscript><p style="padding:1em;background:#fff">這個故事需要開啟 JavaScript 才能播放。</p></noscript>
 </body>
 </html>
